@@ -37,7 +37,7 @@ if not APIFY_API_TOKEN:
 client = ApifyClient(APIFY_API_TOKEN)
 
 # Create FastMCP server
-mcp = FastMCP(name="Social Media Cold Outreach Assistant")
+mcp = FastMCP(name="Social Media Cold Outreach Assistant", stateless_http=True)
 
 print("✅ MCP Server initialized successfully")
 
